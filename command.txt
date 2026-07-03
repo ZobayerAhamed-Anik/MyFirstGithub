@@ -1,7 +1,13 @@
 # Each project to start Git - "git init" is used only one time
 git init
+# Everytime to add something to the project - "git add" is used everytime
 git add .
+# To give or commit a message - " git commit -m "..." " is used (The user email and user name must be configured in the PC)
+# To Configure users info (email) for the first time - "git config --global user.email "user's email" must be run through terminal.
+# To Configure users info (username) for the first time - "git config --global user.name "user's github name" must be run through terminal
 git commit -m "first commit"
+# To set the branch name - "git branch -M main" is used
 git branch -M main
+# Each project to add remote origin only once :
 git remote add origin https://github.com/ZobayerAhamed-Anik/MyFirstGithub.git
 git push -u origin main
